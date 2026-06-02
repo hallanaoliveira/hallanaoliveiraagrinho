@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="game-container">
+  <header>
+    <h1>Agro Forte, Futuro Sustentável</h1>
+    <p>Encontre o equilíbrio perfeito entre produzir e preservar!</p>
+  </header>
+
+  <section class="status-panel">
+    <div class="stat-card">
+      <h3>🌾 Produção</h3>
+      <p id="prod-val">50%</p>
+      <div class="progress-bar"><div id="prod-bar" style="width: 50%;"></div></div>
+    </div>
+    
+    <div class="stat-card">
+      <h3>🌳 Meio Ambiente</h3>
+      <p id="env-val">50%</p>
+      <div class="progress-bar"><div id="env-bar" style="width: 50%;"></div></div>
+    </div>
+
+    <div class="stat-card total-score">
+      <h3>📈 Índice de Sustentabilidade</h3>
+      <p id="score-val">50%</p>
+    </div>
+  </section>
+
+  <section class="game-screen">
+    <div id="feedback-text">O ano começou. Suas decisões moldarão o futuro do planeta e da economia!</div>
+  </section>
+
+  <section class="actions-panel">
+    <h2>Ações de Manejo:</h2>
+    <div class="btn-grid">
+      <button onclick="alterarEquilibrio(15, -10, 'Você expandiu as lavouras convencionais. A produção subiu, mas a biodiversidade sofreu.')">
+        🚜 Expandir Lavoura
+      </button>
+      <button onclick="alterarEquilibrio(-10, 15, 'Área de preservação estendida! A natureza agradece, mas a colheita imediata diminuiu.')">
+        🌱 Reflorestar Reserva
+      </button>
+      <button onclick="alterarEquilibrio(10, 5, 'Tecnologia pura! O uso de bioinsumos aumentou a produção sem agredir o solo.')">
+        🔬 Adotar Bioinsumos
+      </button>
+      <button onclick="alterarEquilibrio(-5, 10, 'Rotação de culturas implementada. O solo se recuperou e garantiu o futuro.')">
+        🔄 Rotacionar Culturas
+      </button>
+    </div>
+    <button id="reset-btn" onclick="resetarJogo()">Reiniciar Ciclo</button>
+  </section>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
